@@ -1,5 +1,5 @@
 (function () {
-  // Soft background music, off until the visitor turns it on; nothing is downloaded before that.
+  // Soft background music, on by default (starts on the visitor's first interaction); pressing the button turns it off.
   // While the music plays, a small picker under the button switches between the candidate tracks.
   var btn = document.querySelector('[data-music]');
   var audio = document.querySelector('[data-music-audio]');
@@ -52,6 +52,19 @@
   });
   document.querySelectorAll('[data-lang-toggle]').forEach(function (b) { b.addEventListener('click', function () { setTimeout(function () { label(!audio.paused); }, 0); }); });
   label(false); mark();
+  // On by default: browsers only let audio start after the visitor's first interaction,
+  // so the music starts on the first tap, click, key press or scroll. Until then nothing is downloaded.
+  // Pressing the button turns it off for the rest of the visit (sessionStorage 'off').
   var saved = null; try { saved = sessionStorage.getItem(KEY); } catch (e) {}
-  if (saved === 'on') document.addEventListener('pointerdown', function (e) { if (!btn.contains(e.target) && !(picker && picker.contains(e.target)) && audio.paused) play(); }, { once: true });
+  if (saved !== 'off') {
+    var START = ['pointerdown', 'keydown', 'touchstart', 'wheel'];
+    var start = function (e) {
+      if (e && btn.contains(e.target)) return;
+      if (e && picker && picker.contains(e.target)) return;
+      if (!audio.paused) return;
+      START.forEach(function (n) { document.removeEventListener(n, start, true); });
+      play();
+    };
+    START.forEach(function (n) { document.addEventListener(n, start, true); });
+  }
 })();
