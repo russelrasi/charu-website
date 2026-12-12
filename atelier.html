@@ -28,6 +28,7 @@
 <link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&family=Noto+Sans+Bengali:wght@400&family=Noto+Serif+Bengali:wght@300;400&family=Tiro+Bangla&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/menu.css">
 <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('is-settled')},1400);</script>
 <script type="application/ld+json">
 {
@@ -61,6 +62,15 @@
       <li class="keep"><button class="lang" type="button" data-lang-toggle aria-pressed="false" lang="bn" data-bn="English">বাংলা</button></li>
       <li class="keep"><a class="btn" href="https://m.me/charubd1" target="_blank" rel="noopener"><span data-bn="<span class=&quot;long&quot;>মেসেঞ্জারে </span>অর্ডার"><span class="long">Order on </span>Messenger</span></a></li>
     </ul>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="site-menu"><span data-bn="মেনু">Menu</span></button>
+  </div>
+  <div class="menu menu--slab" id="site-menu" data-menu hidden>
+    <nav aria-label="Sections" data-bn-aria-label="বিভাগ">
+      <a href="#weaves" data-bn="বুনন">Weaves</a>
+      <a href="#recent" data-bn="সাম্প্রতিক">Recent</a>
+      <a href="#order" data-bn="অর্ডার">How to order</a>
+    </nav>
+    <a class="menu__cta" href="https://m.me/charubd1" target="_blank" rel="noopener" data-bn="মেসেঞ্জারে অর্ডার">Order on Messenger</a>
   </div>
 </header>
 
@@ -458,5 +468,6 @@
 
 <script src="js/air.js" defer></script>
 <script src="js/site.js" defer></script>
+<script src="js/menu.js" defer></script>
 </body>
 </html>
