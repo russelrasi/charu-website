@@ -1,0 +1,15 @@
+/* Studio edition: the music button in the nav */
+.music { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 2px; border: 0; background: none; color: inherit; font: inherit; font-size: 0.875rem; cursor: pointer; }
+.music__bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+.music__bars i { width: 2px; height: 3px; background: currentColor; transition: height 300ms var(--ease); }
+.music.is-on .music__bars i { animation: bar 1.4s ease-in-out infinite; }
+.music.is-on .music__bars i:nth-child(2) { animation-delay: -0.5s; }
+.music.is-on .music__bars i:nth-child(3) { animation-delay: -0.9s; }
+@keyframes bar { 0%, 100% { height: 3px; } 50% { height: 12px; } }
+.music:hover span { text-decoration: underline; text-underline-offset: 0.3em; }
+@media (prefers-reduced-motion: reduce) { .music.is-on .music__bars i { animation: none; height: 8px; } }
+.music-wrap { position: relative; display: inline-flex; }
+.music-picker { position: absolute; top: calc(100% + 10px); right: 0; display: grid; gap: 2px; min-width: 11rem; padding: 6px; background: var(--ivory); color: var(--ink); box-shadow: 0 8px 28px oklch(20% 0.02 50 / 0.18); }
+.music-picker button { display: block; width: 100%; padding: 8px 10px; border: 0; background: none; color: inherit; font: inherit; font-size: 0.8125rem; text-align: left; cursor: pointer; }
+.music-picker button:hover { background: var(--ivory-2); }
+.music-picker button[aria-pressed="true"] { background: var(--ink); color: var(--ivory); }

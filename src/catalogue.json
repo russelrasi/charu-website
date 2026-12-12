@@ -1,0 +1,534 @@
+{
+  "weaves": [
+    {
+      "id": "maheshwari",
+      "name": "Maheshwari silk",
+      "nameBn": "মহেশ্বরী সিল্ক",
+      "short": "Maheshwari",
+      "shortBn": "মহেশ্বরী",
+      "home": "Maheshwar, Madhya Pradesh",
+      "homeBn": "মহেশ্বর, মধ্যপ্রদেশ",
+      "line": "Silk and cotton, light on the shoulder, with a border that reverses.",
+      "lineBn": "রেশম আর সুতির হালকা বুনন, পাড় দুই পিঠেই সমান।",
+      "album": "https://www.facebook.com/media/set/?set=a.1133000018979969&type=3",
+      "albumCount": 80,
+      "tint": "--tint-maheshwari",
+      "print": {
+        "src": "img/weaves/maheshwari-print",
+        "widths": [
+          480,
+          800
+        ],
+        "w": 800,
+        "h": 1067,
+        "alt": "A model in a black Maheshwari silk saree with a mustard block-printed pallu",
+        "altBn": "কালো মহেশ্বরী সিল্ক শাড়িতে মডেল, সরিষা রঙের ব্লক প্রিন্টের আঁচল"
+      },
+      "swatch": {
+        "src": "img/weaves/maheshwari-swatch",
+        "widths": [
+          120,
+          211
+        ],
+        "w": 211,
+        "h": 528
+      }
+    },
+    {
+      "id": "chanderi",
+      "name": "Chanderi silk",
+      "nameBn": "চান্দেরী সিল্ক",
+      "short": "Chanderi",
+      "shortBn": "চান্দেরী",
+      "home": "Chanderi, Madhya Pradesh",
+      "homeBn": "চান্দেরি, মধ্যপ্রদেশ",
+      "line": "Sheer silk and cotton, scattered with small woven motifs.",
+      "lineBn": "পাতলা রেশম-সুতি, জমিনে ছড়ানো ছোট বুটি।",
+      "album": "https://www.facebook.com/media/set/?set=a.1131443735802264&type=3",
+      "albumCount": 55,
+      "tint": "--tint-chanderi",
+      "print": {
+        "src": "img/weaves/chanderi-print",
+        "widths": [
+          480,
+          800
+        ],
+        "w": 800,
+        "h": 1067,
+        "alt": "A model in a rust red Chanderi silk saree with small ivory motifs",
+        "altBn": "মরিচা লাল চান্দেরী সিল্ক শাড়িতে মডেল, ছোট আইভরি বুটি"
+      },
+      "swatch": {
+        "src": "img/weaves/chanderi-swatch",
+        "widths": [
+          120,
+          240
+        ],
+        "w": 240,
+        "h": 600
+      }
+    },
+    {
+      "id": "kota",
+      "name": "Kota Doria",
+      "nameBn": "কোটা ডোরিয়া",
+      "short": "Kota Doria",
+      "shortBn": "কোটা ডোরিয়া",
+      "home": "Kota, Rajasthan",
+      "homeBn": "কোটা, রাজস্থান",
+      "line": "Woven in tiny open squares, so it breathes in the heat.",
+      "lineBn": "ছোট ছোট চৌকো খোপে বোনা, গরমেও আরাম।",
+      "album": "https://www.facebook.com/media/set/?set=a.1131556539124317&type=3",
+      "albumCount": 53,
+      "tint": "--tint-kota",
+      "print": {
+        "src": "img/weaves/kota-print",
+        "widths": [
+          480,
+          800
+        ],
+        "w": 800,
+        "h": 1067,
+        "alt": "A folded madder red Kota Doria saree printed in black and ivory",
+        "altBn": "ভাঁজ করা লালচে কোটা ডোরিয়া শাড়ি, কালো আর আইভরি প্রিন্ট"
+      },
+      "swatch": {
+        "src": "img/weaves/kota-swatch",
+        "widths": [
+          120,
+          233
+        ],
+        "w": 233,
+        "h": 582
+      }
+    },
+    {
+      "id": "kanchipuram",
+      "name": "Cotton Kanchipuram",
+      "nameBn": "কটন কাঞ্চিপুরম",
+      "short": "Kanchipuram",
+      "shortBn": "কাঞ্চিপুরম",
+      "home": "Kanchipuram, Tamil Nadu",
+      "homeBn": "কাঞ্চিপুরম, তামিলনাড়ু",
+      "line": "Cotton with a broad border in a contrasting colour.",
+      "lineBn": "সুতির জমিন, বিপরীত রঙের চওড়া পাড়।",
+      "album": "https://www.facebook.com/media/set/?set=a.1139232205023417&type=3",
+      "albumCount": 38,
+      "tint": "--tint-kanchipuram",
+      "print": {
+        "src": "img/weaves/kanchipuram-print",
+        "widths": [
+          480,
+          800
+        ],
+        "w": 800,
+        "h": 1067,
+        "alt": "A mustard cotton Kanchipuram saree with a vermilion and violet zari border",
+        "altBn": "সরিষা রঙের কটন কাঞ্চিপুরম, সিঁদুর লাল আর বেগুনি জরির পাড়"
+      },
+      "swatch": {
+        "src": "img/weaves/kanchipuram-swatch",
+        "widths": [
+          120,
+          240
+        ],
+        "w": 240,
+        "h": 600
+      }
+    },
+    {
+      "id": "ikkat",
+      "name": "Mercerized Ikkat",
+      "nameBn": "মার্সেরাইজড ইক্কত",
+      "short": "Ikkat",
+      "shortBn": "ইক্কত",
+      "home": "Telangana and Odisha",
+      "homeBn": "তেলেঙ্গানা ও ওড়িশা",
+      "line": "The threads are dyed before weaving, so every edge softens.",
+      "lineBn": "বোনার আগেই সুতো রং করা, তাই নকশার কিনারা নরম।",
+      "album": "https://www.facebook.com/media/set/?set=a.837580848521889&type=3",
+      "albumCount": 17,
+      "tint": "--tint-ikkat",
+      "print": {
+        "src": "img/weaves/ikkat-print",
+        "widths": [
+          480,
+          750
+        ],
+        "w": 750,
+        "h": 1000,
+        "alt": "A royal blue Ikkat saree with red and white ikat columns, hung on a white jali screen",
+        "altBn": "সাদা জালির পর্দায় ঝোলানো রাজকীয় নীল ইক্কত শাড়ি, লাল-সাদা ইক্কতের নকশা"
+      },
+      "swatch": {
+        "src": "img/weaves/ikkat-swatch",
+        "widths": [
+          120,
+          240
+        ],
+        "w": 240,
+        "h": 600
+      }
+    },
+    {
+      "id": "kalamkari",
+      "name": "Cotton Kalamkari",
+      "nameBn": "কটন কালামকারি",
+      "short": "Kalamkari",
+      "shortBn": "কালামকারি",
+      "home": "Andhra Pradesh",
+      "homeBn": "অন্ধ্রপ্রদেশ",
+      "line": "Motifs drawn or block printed by hand, in earth dyes.",
+      "lineBn": "হাতে আঁকা বা ব্লকে ছাপা নকশা, মাটির রঙে।",
+      "album": "https://www.facebook.com/media/set/?set=a.947544880858818&type=3",
+      "albumCount": 8,
+      "tint": "--tint-kalamkari",
+      "print": {
+        "src": "img/weaves/kalamkari-print",
+        "widths": [
+          480,
+          800
+        ],
+        "w": 800,
+        "h": 1066,
+        "alt": "A cotton Kalamkari saree with a cobalt body and a madder red peacock pallu",
+        "altBn": "কোবাল্ট নীল জমিন আর লাল ময়ূর নকশার আঁচলের কটন কালামকারি শাড়ি"
+      },
+      "swatch": {
+        "src": "img/weaves/kalamkari-swatch",
+        "widths": [
+          120,
+          240
+        ],
+        "w": 240,
+        "h": 600
+      }
+    },
+    {
+      "id": "tussar",
+      "name": "Tussar silk",
+      "nameBn": "তসর সিল্ক",
+      "short": "Tussar",
+      "shortBn": "তসর",
+      "home": "Bihar and Jharkhand",
+      "homeBn": "বিহার ও ঝাড়খণ্ড",
+      "line": "Wild silk with its own gold sheen and a dry, textured hand.",
+      "lineBn": "বুনো রেশম, নিজস্ব সোনালি আভা আর খসখসে ছোঁয়া।",
+      "album": "https://www.facebook.com/media/set/?set=a.854820633464577&type=3",
+      "albumCount": 10,
+      "tint": "--tint-tussar",
+      "print": {
+        "src": "img/weaves/tussar-print",
+        "widths": [
+          457
+        ],
+        "w": 457,
+        "h": 610,
+        "alt": "A black Tussar silk saree printed with peach paisleys and a brick red pallu",
+        "altBn": "পিচ রঙের কলকা ছাপা কালো তসর সিল্ক শাড়ি, ইটরঙা আঁচল"
+      },
+      "swatch": {
+        "src": "img/weaves/tussar-swatch",
+        "widths": [
+          120,
+          205
+        ],
+        "w": 205,
+        "h": 512
+      }
+    },
+    {
+      "id": "ajrakh",
+      "name": "Modal Ajrakh",
+      "nameBn": "মডাল আজরাখ",
+      "short": "Ajrakh",
+      "shortBn": "আজরাখ",
+      "home": "Kutch, Gujarat",
+      "homeBn": "কচ্ছ, গুজরাট",
+      "line": "Geometric block prints on soft modal silk.",
+      "lineBn": "নরম মডাল সিল্কে জ্যামিতিক ব্লক প্রিন্ট।",
+      "album": "https://www.facebook.com/media/set/?set=a.868393155440658&type=3",
+      "albumCount": 10,
+      "tint": "--tint-ajrakh",
+      "print": {
+        "src": "img/weaves/ajrakh-print",
+        "widths": [
+          480,
+          768
+        ],
+        "w": 768,
+        "h": 1024,
+        "alt": "A model seated in an indigo Ajrakh saree, its pallu spread wide",
+        "altBn": "নীল আজরাখ শাড়িতে বসে আছেন মডেল, আঁচল মেলে ধরা"
+      },
+      "swatch": {
+        "src": "img/weaves/ajrakh-swatch",
+        "widths": [
+          120,
+          186
+        ],
+        "w": 186,
+        "h": 465
+      }
+    }
+  ],
+  "band": {
+    "label": "Lookbook",
+    "labelBn": "লুকবুক",
+    "title": "Maheshwari silk, block printed",
+    "titleBn": "ব্লক প্রিন্টের মহেশ্বরী সিল্ক",
+    "line": "Three looks from the October 2025 album.",
+    "lineBn": "অক্টোবর ২০২৫-এর অ্যালবাম থেকে তিনটি লুক।",
+    "album": "https://www.facebook.com/media/set/?set=a.1133000018979969&type=3",
+    "photos": [
+      {
+        "src": "img/band/band-1",
+        "widths": [
+          640,
+          851
+        ],
+        "w": 851,
+        "h": 1277,
+        "alt": "A model in a violet Maheshwari silk saree with a golden zari border, arms folded",
+        "altBn": "সোনালি জরির পাড়ের বেগুনি মহেশ্বরী সিল্ক শাড়িতে মডেল",
+        "sizes": "(min-width: 60rem) 34vw, 78vw"
+      },
+      {
+        "src": "img/band/band-2",
+        "widths": [
+          640,
+          851
+        ],
+        "w": 851,
+        "h": 1277,
+        "alt": "A model in a black Maheshwari silk saree with cream motifs and a mustard border",
+        "altBn": "ক্রিম নকশা আর সরিষা পাড়ের কালো মহেশ্বরী সিল্ক শাড়িতে মডেল",
+        "sizes": "(min-width: 60rem) 34vw, 78vw"
+      },
+      {
+        "src": "img/band/band-3",
+        "widths": [
+          640,
+          851
+        ],
+        "w": 851,
+        "h": 1277,
+        "alt": "A model in a burnt orange Maheshwari silk saree with cream lotus prints",
+        "altBn": "ক্রিম পদ্ম ছাপের পোড়া কমলা মহেশ্বরী সিল্ক শাড়িতে মডেল",
+        "sizes": "(min-width: 60rem) 34vw, 78vw"
+      }
+    ]
+  },
+  "recent": [
+    {
+      "id": "r01",
+      "name": "Maheshwari silk",
+      "nameBn": "মহেশ্বরী সিল্ক",
+      "colour": "Black, red border",
+      "colourBn": "কালো, লাল পাড়",
+      "photo": "https://www.facebook.com/photo/?fbid=1133000212313283&set=a.1133000018979969",
+      "img": {
+        "src": "img/recent/r01",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 854,
+        "alt": "Model in a black Maheshwari silk saree with cream flowers and a red zari border",
+        "altBn": "ক্রিম ফুল আর লাল জরির পাড়ের কালো মহেশ্বরী সিল্ক শাড়ি"
+      }
+    },
+    {
+      "id": "r02",
+      "name": "Maheshwari silk",
+      "nameBn": "মহেশ্বরী সিল্ক",
+      "colour": "Mustard chevron pallu",
+      "colourBn": "সরিষা রঙের শেভরন আঁচল",
+      "photo": "https://www.facebook.com/photo/?fbid=1183178983962072&set=a.1183178013962169",
+      "img": {
+        "src": "img/recent/r02",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 853,
+        "alt": "A Maheshwari silk saree hung full length, its mustard pallu printed with black chevrons",
+        "altBn": "কালো শেভরন ছাপা সরিষা রঙের আঁচলের মহেশ্বরী সিল্ক শাড়ি"
+      }
+    },
+    {
+      "id": "r03",
+      "name": "Kota Doria",
+      "nameBn": "কোটা ডোরিয়া",
+      "colour": "Red, black zigzags",
+      "colourBn": "লাল-কালো জিগজ্যাগ",
+      "photo": "https://www.facebook.com/photo/?fbid=1131559395790698&set=a.1131556539124317",
+      "img": {
+        "src": "img/recent/r03",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 854,
+        "alt": "A folded Kota Doria saree with red, black and ivory zigzag bands",
+        "altBn": "লাল, কালো আর আইভরি জিগজ্যাগের ভাঁজ করা কোটা ডোরিয়া শাড়ি"
+      }
+    },
+    {
+      "id": "r04",
+      "name": "Chanderi silk",
+      "nameBn": "চান্দেরী সিল্ক",
+      "colour": "Ivory pinstripe",
+      "colourBn": "আইভরি পিনস্ট্রাইপ",
+      "photo": "https://www.facebook.com/photo/?fbid=1131445469135424&set=a.1131443735802264",
+      "img": {
+        "src": "img/recent/r04",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 854,
+        "alt": "Model in an ivory pinstriped Chanderi silk saree with a rust zari border",
+        "altBn": "মরিচা রঙের জরির পাড়ের আইভরি পিনস্ট্রাইপ চান্দেরী সিল্ক শাড়ি"
+      }
+    },
+    {
+      "id": "r05",
+      "name": "Mercerized Ikkat",
+      "nameBn": "মার্সেরাইজড ইক্কত",
+      "colour": "Brick red, teal",
+      "colourBn": "ইটরঙা, টিল পাড়",
+      "photo": "https://www.facebook.com/photo/?fbid=837579791855328&set=a.837580848521889",
+      "img": {
+        "src": "img/recent/r05",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 853,
+        "alt": "A brick red Ikkat saree with white waves and wide teal borders",
+        "altBn": "সাদা ঢেউ নকশা আর চওড়া টিল পাড়ের ইটরঙা ইক্কত শাড়ি"
+      }
+    },
+    {
+      "id": "r07",
+      "name": "Chanderi silk",
+      "nameBn": "চান্দেরী সিল্ক",
+      "colour": "Ivory, black dots",
+      "colourBn": "আইভরি, কালো ডট",
+      "photo": "https://www.facebook.com/photo/?fbid=1131444725802165&set=a.1131443735802264",
+      "img": {
+        "src": "img/recent/r07",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 854,
+        "alt": "Model in an ivory Chanderi silk saree with large black polka dots",
+        "altBn": "বড় কালো পোলকা ডটের আইভরি চান্দেরী সিল্ক শাড়ি"
+      }
+    },
+    {
+      "id": "r08",
+      "name": "Cotton Kanchipuram",
+      "nameBn": "কটন কাঞ্চিপুরম",
+      "colour": "Slate, fuchsia buttis",
+      "colourBn": "স্লেট, ফুশিয়া বুটি",
+      "photo": "https://www.facebook.com/photo/?fbid=1139309421682362&set=a.1139232205023417",
+      "img": {
+        "src": "img/recent/r08",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 853,
+        "alt": "A folded slate green cotton Kanchipuram saree with fuchsia buttis and a navy border",
+        "altBn": "ফুশিয়া বুটি আর নেভি পাড়ের স্লেট সবুজ কটন কাঞ্চিপুরম"
+      }
+    },
+    {
+      "id": "r10",
+      "name": "Maheshwari silk",
+      "nameBn": "মহেশ্বরী সিল্ক",
+      "colour": "Black, white leaves",
+      "colourBn": "কালো, সাদা পাতা",
+      "photo": "https://www.facebook.com/photo/?fbid=1183179030628734&set=a.1183178013962169",
+      "img": {
+        "src": "img/recent/r10",
+        "widths": [
+          400,
+          640
+        ],
+        "w": 640,
+        "h": 853,
+        "alt": "A black Maheshwari silk saree hung full length, printed with rows of white leaves",
+        "altBn": "সারি সারি সাদা পাতা ছাপা কালো মহেশ্বরী সিল্ক শাড়ি"
+      }
+    }
+  ],
+  "clients": {
+    "lead": "Sent in by clients once their sarees arrived.",
+    "leadBn": "শাড়ি হাতে পেয়ে ক্লায়েন্টরা পাঠিয়েছেন।",
+    "album": "https://www.facebook.com/media/set/?set=a.642786918001284&type=3",
+    "albumCount": 104,
+    "photos": [
+      {
+        "src": "img/clients/client-1",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "w": 1200,
+        "h": 1500,
+        "alt": "A client in a magenta saree with a Kalamkari border, standing in kash grass at golden hour",
+        "altBn": "কাশবনে সোনালি আলোয় কালামকারি পাড়ের ম্যাজেন্টা শাড়িতে একজন ক্লায়েন্ট"
+      },
+      {
+        "src": "img/clients/client-2",
+        "widths": [
+          480,
+          800,
+          852
+        ],
+        "w": 852,
+        "h": 1705,
+        "alt": "A smiling client in an indigo and cream block-printed saree, seated on a wooden chair",
+        "altBn": "নীল-ক্রিম ব্লক প্রিন্ট শাড়িতে হাসিমুখে একজন ক্লায়েন্ট"
+      },
+      {
+        "src": "img/clients/client-3",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "w": 1200,
+        "h": 1800,
+        "alt": "A client in a cream floral saree, seated in a boat among pink water lilies",
+        "altBn": "শাপলার বিলে নৌকায় ক্রিম ফুলেল শাড়িতে একজন ক্লায়েন্ট"
+      }
+    ],
+    "voices": [
+      {
+        "en": "Apu, I have fallen in love with the muslin saree. The parcel came on time.",
+        "bn": "আপু মসলিন শাড়ীর প্রেমে পড়ে গেছি। পার্সেল সময়মতো পেয়েছি।",
+        "by": "Client, 2024, translated",
+        "byBn": "ক্লায়েন্টের রিভিউ, ২০২৪"
+      },
+      {
+        "en": "Watching the live, I could not tell the saree was this beautiful.",
+        "bn": "লাইভে দেখে বুঝিনি যে শাড়িটা এত সুন্দর।",
+        "by": "Client, 2024, translated",
+        "byBn": "ক্লায়েন্টের রিভিউ, ২০২৪"
+      }
+    ]
+  }
+}

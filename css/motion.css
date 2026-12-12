@@ -1,0 +1,41 @@
+/* Motion edition: extra motion over the maison styles. Everything is CSS or video; nothing blocks first paint. */
+.hero--film .hero__copy { bottom: clamp(24px, 5vh, 56px); }
+.hero--film::after { height: 30%; }
+.hero--film h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* A ribbon of weave names, sliding slowly; pauses on hover and for reduced motion */
+.ribbon { overflow: hidden; padding: var(--s4) 0; border-block: 1px solid var(--rule); background: var(--ivory); }
+.ribbon__track { display: flex; width: max-content; gap: var(--s5); animation: ribbon 40s linear infinite; }
+.ribbon:hover .ribbon__track, .ribbon.is-held .ribbon__track { animation-play-state: paused; }
+.ribbon span { font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.5rem); white-space: nowrap; }
+.ribbon span:nth-child(even) { font-style: italic; color: var(--cocoa); }
+@keyframes ribbon { to { transform: translate3d(-50%, 0, 0); } }
+
+/* The Remotion lookbook film as a full-bleed band */
+.reel { position: relative; margin-top: var(--s7); background: var(--night); }
+.reel video, .reel img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.reel__cap { position: absolute; left: 50%; bottom: var(--s5); transform: translateX(-50%); display: grid; justify-items: center; gap: var(--s1); padding: var(--s3) var(--s4); background: var(--ivory); text-align: center; }
+.reel__cap h2 { font-size: clamp(1.5rem, 2.4vw, 2.25rem); }
+.reel__cap a { font-size: 0.9375rem; text-underline-offset: 0.35em; }
+@media (max-width: 43.99rem) { .reel video, .reel img { aspect-ratio: 2 / 3; } .reel__cap { position: relative; left: auto; bottom: auto; transform: none; margin: -48px var(--s2) 0; } }
+
+/* Scroll-driven reveals: images unveil and settle as they enter (browsers without scroll timelines show them as they are) */
+@supports (animation-timeline: view()) {
+  .tile__img, .rail .photo, .clients__img, .spread__img {
+    animation: unveil linear both; animation-timeline: view(); animation-range: entry 0% entry 70%;
+  }
+  .tile__img img, .rail .photo img, .clients__img img, .spread__img img {
+    animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 60%;
+  }
+  .intro h2, .order h2 { animation: rise linear both; animation-timeline: view(); animation-range: entry 10% entry 80%; }
+}
+@keyframes unveil { from { clip-path: inset(18% 0 0 0); opacity: 0.2; } to { clip-path: inset(0 0 0 0); opacity: 1; } }
+@keyframes settle { from { transform: scale(1.14); } to { transform: scale(1); } }
+@keyframes rise { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ribbon__track { animation: none; }
+  .tile__img, .rail .photo, .clients__img, .spread__img, .tile__img img, .rail .photo img, .clients__img img, .spread__img img, .intro h2, .order h2 { animation: none !important; }
+}
+.hero--film .hero__copy > p { display: none; }
+@media (max-width: 43.99rem) { .hero--film .hero__copy { display: none; } }
