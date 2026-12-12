@@ -160,7 +160,7 @@ console.log(`maison.html written: ${cat.weaves.length} tiles, ${cat.recent.lengt
     .replace('data-src-wide="media/hero-1600.mp4" data-src-tall="media/hero-720.mp4"', 'data-src-wide="media/studio-1600.mp4" data-src-tall="media/studio-720.mp4"')
     .replace('<button class="lang"', musicBtn + '<button class="lang"')
     .replace('<aside class="buybar"', '<audio data-music-audio data-src="media/music/sitar.m4a" loop preload="none"></audio>\n<aside class="buybar"')
-    .replace('<script src="js/luxe.js" defer></script>', '<script src="js/luxe.js" defer></script>\n<script src="js/music.js" defer></script>')
+    .replace('<script src="js/luxe.js" defer></script>', '<script src="js/luxe.js" defer></script>\n<script src="js/music.js?v=2" defer></script>')
     .replace(/<a href="motion\.html"[^>]*>Motion edition<\/a> /, '<a href="index.html" data-bn="মেইসন সংস্করণ">Maison edition</a> <a href="motion.html" data-bn="মোশন সংস্করণ">Motion edition</a> ');
   await fs.writeFile(path.join(ROOT, 'index.html'), st.replace(/href="index\.html"/g, 'href="maison.html"'));
   console.log('index.html (studio) written');
